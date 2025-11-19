@@ -50,7 +50,7 @@ class AboutScreen extends StatelessWidget {
                   Text("Dibuat menggunakan Flutter & Library 'quran'"),
                   SizedBox(height: 10),
                   Text(
-                    "© 2025 Copyright by Ilham_Halim", // Ganti juga disini
+                    "© 2025 Copyright by MuhammadIlhamAbdulhalim_23552011266", // Ganti juga disini
                     style: TextStyle(fontWeight: FontWeight.bold),
                   ),
                 ],
